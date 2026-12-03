@@ -6,7 +6,7 @@ import { scrollToSection } from '../sections.js'
 import { useReducedMotion } from '../hooks/useReducedMotion.js'
 
 /* global __HERO_V__ */
-const HERO_SRC = `img/hero_supply_chain.svg${typeof __HERO_V__ === 'string' ? `?v=${__HERO_V__}` : ''}`
+const HERO_SRC = `img/hero_tech_port_1920.webp${typeof __HERO_V__ === 'string' ? `?v=${__HERO_V__}` : ''}`
 
 export default function Hero() {
   const { t, L } = useLocalized()
@@ -20,7 +20,11 @@ export default function Hero() {
       <img
         className="hero__img"
         src={asset(HERO_SRC)}
-        alt="Animated supply chain network from supplier to customer, with a barge on an inland waterway and analytics cards for fleet performance and demand forecast"
+        srcSet={`${asset(`img/hero_tech_port_960.webp?v=${__HERO_V__}`)} 960w, ${asset(HERO_SRC)} 1821w`}
+        sizes="(min-width: 992px) calc(100vw - 288px), 100vw"
+        width="1821"
+        height="864"
+        alt="Container ship at a seaport, connected to cloud data, analytics, warehousing, location and transport icons"
         fetchPriority="high"
       />
       <div className="hero__inner">

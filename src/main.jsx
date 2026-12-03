@@ -4,6 +4,7 @@ import { createRoot, hydrateRoot } from 'react-dom/client'
 import './styles/bootstrap.scss'
 import './styles/theme.css'
 import './styles/app.css'
+import './styles/hero-sidebar.css'
 import './i18n/index.js'
 import App from './App.jsx'
 
