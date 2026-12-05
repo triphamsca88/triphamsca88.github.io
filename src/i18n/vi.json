@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Phạm Đức Trí | Phân tích chuỗi cung ứng",
+    "description": "Sinh viên năm ba ngành Công nghệ Logistics tại UEH với nền tảng phân tích dữ liệu chuỗi cung ứng. Thực tập sinh Phân tích chuỗi cung ứng tại Cofano Asia."
+  },
+  "nav": {
+    "about": "Giới thiệu",
+    "education": "Học vấn",
+    "experience": "Kinh nghiệm",
+    "leadership": "Hoạt động",
+    "skills": "Kỹ năng",
+    "projects": "Dự án",
+    "certifications": "Chứng chỉ",
+    "awards": "Thành tích",
+    "openMenu": "Mở menu",
+    "closeMenu": "Đóng menu",
+    "primary": "Các mục nội dung",
+    "skip": "Chuyển đến nội dung"
+  },
+  "contact": {
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "facebook": "Facebook",
+    "copy": "Sao chép địa chỉ email",
+    "copied": "Đã sao chép",
+    "copyShort": "Sao chép"
+  },
+  "hero": {
+    "greeting": "Xin chào, tôi là",
+    "aboutBtn": "Về tôi",
+    "experienceBtn": "Kinh nghiệm"
+  },
+  "kpi": {
+    "aria": "Thông tin nổi bật",
+    "gpa": "GPA",
+    "gpaNote": "Tương đương {{note}}",
+    "internship": "Tháng",
+    "internshipNote": "Kinh nghiệm làm việc thực tế",
+    "awards": "Giải thưởng",
+    "awardsNote": "Danh hiệu và giải thưởng",
+    "certificates": "Chứng chỉ",
+    "certificatesNote": "Chứng chỉ chuyên môn"
+  },
+  "sections": {
+    "about": "Về tôi",
+    "education": "Học vấn",
+    "experience": "Kinh nghiệm",
+    "leadership": "Lãnh đạo và Hoạt động",
+    "skills": "Kỹ năng",
+    "projects": "Dự án",
+    "certifications": "Chứng chỉ",
+    "awards": "Danh hiệu và Giải thưởng"
+  },
+  "common": {
+    "present": "Hiện tại",
+    "to": "đến",
+    "viewCertificate": "Xem chứng nhận",
+    "verify": "Xác minh",
+    "close": "Đóng",
+    "project": "Dự án",
+    "issued": "Cấp ngày",
+    "openImage": "Mở ảnh chứng nhận",
+    "escHint": "Nhấn Esc để đóng",
+    "roles_one": "{{count}} vai trò",
+    "roles_other": "{{count}} vai trò"
+  },
+  "filters": {
+    "label": "Lọc chứng chỉ",
+    "all": "Tất cả",
+    "supply_chain": "Chuỗi cung ứng",
+    "data": "Dữ liệu",
+    "ai": "AI và Quản lý",
+    "language": "Ngoại ngữ",
+    "showing": "Hiển thị {{count}} trong {{total}} chứng chỉ"
+  },
+  "projects": {
+    "status": "Đang hoàn thiện",
+    "title": "Dự án sắp được giới thiệu",
+    "body": "Các nghiên cứu tình huống sẽ được đăng tải khi dự án hoàn tất.",
+    "overview": "Tổng quan",
+    "problem": "Bài toán",
+    "role": "Đóng góp của tôi",
+    "how": "Quy trình hoạt động của hệ thống IoT",
+    "tools": "Công cụ",
+    "results": "Kết quả",
+    "code": "Xem mã nguồn",
+    "certificate": "Chứng nhận giải thưởng",
+    "gallery": "Hình ảnh và Video",
+    "openImage": "Mở ảnh đầy đủ",
+    "prev": "Nội dung trước",
+    "next": "Nội dung tiếp theo",
+    "viewerHint": "Chọn ảnh thu nhỏ để xem bảng điều khiển, phần cứng, sơ đồ, video và chứng nhận.",
+    "open": "Xem chi tiết dự án",
+    "upcoming": "Dự án tiếp theo đang được hoàn thiện.",
+    "researchTopic": "Tên đề tài đầy đủ",
+    "highlights": "Điểm nổi bật của dự án"
+  },
+  "awards": {
+    "rank": "Xếp hạng"
+  },
+  "footer": {
+    "rights": "Bảo lưu mọi quyền.",
+    "updated": "Cập nhật lần cuối",
+    "backToTop": "Về đầu trang"
+  },
+  "skills": {
+    "overall": "Điểm tổng",
+    "bands": "Điểm thành phần {{test}}"
+  },
+  "cv": {
+    "label": "Xem CV",
+    "short": "CV",
+    "aria": "Mở CV tiếng Anh (PDF) trong tab mới"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "english": "English",
+    "vietnamese": "Tiếng Việt"
+  }
+}

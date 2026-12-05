@@ -34,7 +34,7 @@ export default function Experience() {
               {x.project && (
                 <div className="tl-project">
                   <span className="tl-project__label">{t('common.project')}</span>
-                  <p className="tl-project__text">{L(x.project).replace(/^Project:\s*/, '')}</p>
+                  <p className="tl-project__text">{L(x.project).replace(/^(Project|Dự án):\s*/, '')}</p>
                 </div>
               )}
               <Bullets items={x.bullets.map(L)} />

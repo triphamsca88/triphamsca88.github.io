@@ -92,7 +92,9 @@
     "next": "Next item",
     "viewerHint": "Select a thumbnail to view the dashboard, hardware, diagrams, videos and certificate.",
     "open": "View selected project",
-    "upcoming": "The next case study is on its way."
+    "upcoming": "The next case study is on its way.",
+    "researchTopic": "Full research topic",
+    "highlights": "Project highlights"
   },
   "awards": {
     "rank": "Rank"
@@ -110,5 +112,10 @@
     "label": "View CV",
     "short": "CV",
     "aria": "Open my CV (PDF) in a new tab"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "vietnamese": "Tiếng Việt"
   }
 }

@@ -34,9 +34,9 @@ function LanguageBlock({ items }) {
       </div>
       <ul className="bands" aria-label={t('skills.bands', { test: item.test })}>
         {item.bands.map((b) => (
-          <li className="band" key={b.label}>
+          <li className="band" key={L(b.label)}>
             <span className="band__score">{b.score.toFixed(1)}</span>
-            <span className="band__label">{b.label}</span>
+            <span className="band__label">{L(b.label)}</span>
           </li>
         ))}
       </ul>

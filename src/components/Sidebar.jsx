@@ -6,6 +6,7 @@ import { asset } from '../utils/asset.js'
 import RouteNav from './RouteNav.jsx'
 import ContactIcons from './ContactIcons.jsx'
 import CvButton from './CvButton.jsx'
+import LanguageSwitch from './LanguageSwitch.jsx'
 import { useScrollSpy } from '../hooks/useScrollSpy.js'
 import { SECTION_IDS } from '../sections.js'
 
@@ -20,7 +21,7 @@ function Avatar({ small }) {
 }
 
 export default function Sidebar() {
-  const { t, L } = useLocalized()
+  const { t, L, lang } = useLocalized()
   // Scrollspy state lives here so only the menu re-renders while scrolling.
   const active = useScrollSpy(SECTION_IDS)
   const [open, setOpen] = useState(false)
@@ -44,7 +45,7 @@ export default function Sidebar() {
       <aside className="sidebar" aria-label={profile.name}>
         <div className="sidebar__id">
           <Avatar />
-          <p className="sidebar__name">{profile.name}</p>
+          <p className="sidebar__name">{lang === 'vi' ? profile.nameVi : profile.name}</p>
           <div className="sidebar__roles">
             <p className="sidebar__role">{L(profile.title)}</p>
             <p className="sidebar__tagline">{L(profile.tagline)}</p>
@@ -52,6 +53,7 @@ export default function Sidebar() {
         </div>
         <RouteNav active={active} />
         <div className="sidebar__foot">
+          <LanguageSwitch />
           <CvButton />
           <ContactIcons />
         </div>
@@ -61,11 +63,12 @@ export default function Sidebar() {
         <a className="topbar__brand" href="#top" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0 }) }}>
           <Avatar small />
           <div>
-            <span className="topbar__name">{profile.name}</span>
+            <span className="topbar__name">{lang === 'vi' ? profile.nameVi : profile.name}</span>
             <span className="topbar__role">{L(profile.title)}</span>
           </div>
         </a>
         <div className="topbar__actions">
+        <LanguageSwitch />
         <CvButton variant="compact" />
         <button
           type="button"

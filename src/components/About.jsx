@@ -5,7 +5,8 @@ import { numOf } from '../sections.js'
 
 // Wrap the configured key phrases of a sentence so they stand out against lighter body text.
 function Emphasised({ text }) {
-  const marks = profile.summaryHighlights || []
+  const { L } = useLocalized()
+  const marks = (profile.summaryHighlights || []).map(m => ({ ...m, text: L(m.text) }))
   const parts = []
   let rest = text
   while (rest) {

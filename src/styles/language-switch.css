@@ -1,0 +1,17 @@
+.language-switch { display: inline-flex; align-self: center; gap: 3px; padding: 3px; border: 1px solid #ffffff40; border-radius: 5px; flex: none; }
+.language-switch button { min-width: 36px; min-height: 34px; padding: 4px 7px; border: 0; border-radius: 3px; background: transparent; color: #c6c7ca; font: inherit; font-size: .78rem; font-weight: 500; cursor: pointer; }
+.language-switch button[aria-pressed='true'] { background: #ededeb; color: #292d32; }
+.language-switch button:hover { color: white; background: #ffffff1a; }
+.language-switch button[aria-pressed='true']:hover { color: #292d32; background: white; }
+html[lang='vi'] .hero__name { letter-spacing: -.025em; line-height: 1.22; }
+html[lang='vi'] .hero__eyebrow { line-height: 1.6; }
+@media (max-width: 575.98px) {
+  .topbar { gap: 8px; padding-inline: 10px; }
+  .topbar__brand { gap: 8px; flex: 1; overflow: hidden; }
+  .topbar__name { font-size: .88rem; }
+  .topbar__role { font-size: .65rem; }
+  .topbar__actions { gap: 6px; }
+  .topbar .cv-btn--compact { padding-inline: 9px; }
+  .topbar .language-switch button { min-width: 30px; padding-inline: 5px; }
+  .topbar .avatar--sm { display: none; }
+}

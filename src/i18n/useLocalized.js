@@ -1,14 +1,14 @@
 import { useTranslation } from 'react-i18next'
+import vietnamese from './content.vi.json'
 
-// Read the English text of a data field ({ en } objects, or plain strings that pass through).
-// Older entries still carry a `vi` value; it is no longer shown.
+// Resolve reviewed Vietnamese copy while preserving the original English data.
 export function useLocalized() {
   const { t, i18n } = useTranslation()
-  const lang = 'en'
+  const lang = i18n.resolvedLanguage === 'vi' ? 'vi' : 'en'
   const L = (field) => {
     if (field == null) return ''
-    if (typeof field === 'string') return field
-    return field[lang] ?? field.en ?? ''
+    if (typeof field === 'string') return lang === 'vi' ? vietnamese[field] ?? field : field
+    return lang === 'vi' ? vietnamese[field.en] ?? field.vi ?? field.en ?? '' : field.en ?? ''
   }
   return { t, i18n, lang, L }
 }

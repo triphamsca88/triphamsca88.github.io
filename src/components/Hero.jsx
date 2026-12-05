@@ -9,7 +9,7 @@ import { useReducedMotion } from '../hooks/useReducedMotion.js'
 const HERO_SRC = `img/hero_tech_port_1920.webp${typeof __HERO_V__ === 'string' ? `?v=${__HERO_V__}` : ''}`
 
 export default function Hero() {
-  const { t, L } = useLocalized()
+  const { t, L, lang } = useLocalized()
   const reduced = useReducedMotion()
   const go = (id) => (e) => {
     e.preventDefault()
@@ -24,13 +24,13 @@ export default function Hero() {
         sizes="(min-width: 992px) calc(100vw - 288px), 100vw"
         width="1821"
         height="864"
-        alt="Container ship at a seaport, connected to cloud data, analytics, warehousing, location and transport icons"
+        alt={L("Container ship at a seaport, connected to cloud data, analytics, warehousing, location and transport icons")}
         fetchPriority="high"
       />
       <div className="hero__inner">
         <div className="hero__panel">
           <span className="hero__eyebrow">{t('hero.greeting')}</span>
-          <h1 className="hero__name" id="hero-name">{profile.name}</h1>
+          <h1 className="hero__name" id="hero-name">{lang === 'vi' ? profile.nameVi : profile.name}</h1>
           <p className="hero__intro">{L(profile.intro)}</p>
           <div className="hero__actions">
             <a className="btn btn--primary" href="#about" onClick={go('about')}>

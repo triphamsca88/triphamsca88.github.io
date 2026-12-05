@@ -12,7 +12,7 @@ import { useLightbox } from './Lightbox.jsx'
 function AwardRow({ a }) {
   const { t, L, lang } = useLocalized()
   const openLightbox = useLightbox()
-  const caption = `${L(a.rank)}, ${a.title}`
+  const caption = `${L(a.rank)}, ${L(a.title)}`
   return (
     <li className="award">
       <div className="award__rank">
@@ -20,7 +20,7 @@ function AwardRow({ a }) {
         <span className="award__date">{a.period ? formatRange(a.period.start, a.period.end, lang, t) : formatDate(a.date, lang)}</span>
       </div>
       <div className="award__body">
-        <h3 className="award__title">{a.title}</h3>
+        <h3 className="award__title">{L(a.title)}</h3>
         {a.theme && <p className="award__theme">{L(a.theme)}</p>}
         <p className="award__org">
           <LogoTile src={a.logo} name={a.org} size={a.logoWide ? 'wide' : 'sm'} />
@@ -30,7 +30,7 @@ function AwardRow({ a }) {
       </div>
       {a.thumb && (
         <div className="award__media">
-          <button type="button" className="award__thumb" aria-label={`${t('common.openImage')}: ${a.title}`}
+          <button type="button" className="award__thumb" aria-label={`${t('common.openImage')}: ${L(a.title)}`}
             onClick={() => openLightbox({ src: a.image, alt: a.alt, caption })}>
             <img src={asset(a.thumb)} alt="" loading="lazy" decoding="async" />
           </button>

@@ -1,11 +1,12 @@
 import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 import en from './en.json'
+import vi from './vi.json'
 
-// English only (Vietnamese was removed at the owner's request). Interface strings stay in en.json
-// so labels can be edited in one place.
+// Always begin in English. Language changes are explicit and are not persisted.
 i18n.use(initReactI18next).init({
-  resources: { en: { translation: en } },
+  resources: { en: { translation: en }, vi: { translation: vi } },
+  supportedLngs: ['en', 'vi'],
   lng: 'en',
   fallbackLng: 'en',
   interpolation: { escapeValue: false },
