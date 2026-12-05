@@ -3,6 +3,7 @@ import skills from '../data/skills.js'
 import { asset } from '../utils/asset.js'
 import { numOf } from '../sections.js'
 import SectionHeader from './SectionHeader.jsx'
+const groupIcons = { data: 'data', supply_chain: 'supply-chain', soft: 'soft', languages: 'languages' }
 
 function ToolList({ items }) {
   const { L } = useLocalized()
@@ -60,14 +61,21 @@ export default function Skills() {
       <div className="section__inner">
         <SectionHeader num={numOf('skills')} title={t('sections.skills')} id="skills-title" />
         <div className="skills-panel">
-          {skills.map((group) => (
+          {skills.map((group) => {
+            return (
             <section className={`skill-block skill-block--${group.id}`} key={group.id} aria-labelledby={`skill-${group.id}`}>
-              <h3 className="skill-block__title" id={`skill-${group.id}`}>{L(group.title)}</h3>
+              <div className="skill-block__heading">
+                <span className="skill-block__icon" aria-hidden="true">
+                  <img src={asset(`img/skills/${groupIcons[group.id]}.png`)} alt="" width="64" height="64" decoding="async" />
+                </span>
+                <h3 className="skill-block__title" id={`skill-${group.id}`}>{L(group.title)}</h3>
+              </div>
               {group.layout === 'tools' && <ToolList items={group.items} />}
               {group.layout === 'languages' && <LanguageBlock items={group.items} />}
               {!group.layout && <Chips items={group.items} />}
             </section>
-          ))}
+            )
+          })}
         </div>
       </div>
     </section>
