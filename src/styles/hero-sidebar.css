@@ -50,13 +50,16 @@
   object-fit: cover; object-position: 65% center;
   filter: none; opacity: 1;
 }
+.hero__motion { visibility: hidden; pointer-events: none; }
+.hero__motion[data-motion-ready='true'] { visibility: visible; }
+.hero:has(.hero__motion[data-motion-ready='true']) > img.hero__img { visibility: hidden; }
 .hero::before {
   background: linear-gradient(90deg, #f3f4f2 0%, #f3f4f2ed 24%, #f3f4f2a6 35%, #f3f4f21a 47%, transparent 55%);
 }
 .hero__panel { max-width: 46%; gap: 24px; }
 .hero__eyebrow { color: #565a60; font-size: 1.08rem; }
 .hero__name { color: var(--navy-900); font-size: clamp(2.7rem,4.5vw,4.5rem); letter-spacing: -.055em; line-height: 1.12; }
-.hero__intro { color: #253744; font-weight: 300; font-size: 1.04rem; line-height: 1.85; max-width: 28em; opacity: 1; }
+.hero__intro { color: #081a2b; font-weight: 300; font-size: 1.04rem; line-height: 1.85; max-width: 28em; opacity: 1; }
 .hero__actions .btn { border-radius: 4px; padding: 14px 24px; font-weight: 500; }
 .hero__actions .btn--primary { background: #292d32; color: var(--white); border-color: #292d32; }
 .hero__actions .btn--primary:hover { background: #41464d; border-color: #41464d; transform: none; }

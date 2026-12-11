@@ -1,9 +1,12 @@
+import { useEffect, useRef } from 'react'
 import { ArrowRight } from 'lucide-react'
 import { useLocalized } from '../i18n/useLocalized.js'
 import profile from '../data/profile.js'
 import { asset } from '../utils/asset.js'
 import { scrollToSection } from '../sections.js'
 import { useReducedMotion } from '../hooks/useReducedMotion.js'
+import heroMotionPhoto from '../assets/hero-port-motion.webp'
+import { startHeroMotion } from './heroMotion.js'
 
 /* global __HERO_V__ */
 const HERO_SRC = `img/hero_tech_port_1920.webp${typeof __HERO_V__ === 'string' ? `?v=${__HERO_V__}` : ''}`
@@ -11,6 +14,8 @@ const HERO_SRC = `img/hero_tech_port_1920.webp${typeof __HERO_V__ === 'string' ?
 export default function Hero() {
   const { t, L, lang } = useLocalized()
   const reduced = useReducedMotion()
+  const motionRef = useRef(null)
+  useEffect(() => startHeroMotion(motionRef.current, heroMotionPhoto), [])
   const go = (id) => (e) => {
     e.preventDefault()
     scrollToSection(id, reduced)
@@ -26,6 +31,13 @@ export default function Hero() {
         height="864"
         alt={L("Container ship at a seaport, connected to cloud data, analytics, warehousing, location and transport icons")}
         fetchPriority="high"
+      />
+      <canvas
+        ref={motionRef}
+        className="hero__img hero__motion"
+        width="1821"
+        height="864"
+        aria-hidden="true"
       />
       <div className="hero__inner">
         <div className="hero__panel">
